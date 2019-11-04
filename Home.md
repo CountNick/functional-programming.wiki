@@ -1,1 +1,7 @@
-# functional programming
+# 1 - Introduction
+
+* ## [1.1 - Debriefing](https://github.com/CountNick/functional-programming/wiki/1.1---Debriefing)
+
+# 2 - Concept
+
+* ## [2.1 - Research through data]()
