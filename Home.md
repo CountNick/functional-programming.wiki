@@ -4,5 +4,5 @@
 
 # 2 - Concept
 
-* ## [2.1 - Research through data]()
+* ## [2.1 - Research through data](https://github.com/CountNick/functional-programming/wiki/2.1---Research-through-data)
 * ## [2.2 - Ideation](https://github.com/CountNick/functional-programming/wiki/2.2-Ideation)
