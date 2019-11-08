@@ -10,4 +10,4 @@
 
 # 3 - Functional-programming
 
-* ## [3.1 - What does it mean?](https://github.com/CountNick/functional-programming/wiki/2.1-What-does-it-mean)
+* ## [3.1 - What does it mean?](https://github.com/CountNick/functional-programming/wiki/3.1-What-does-it-mean%3F)
