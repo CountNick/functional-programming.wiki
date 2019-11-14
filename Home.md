@@ -11,3 +11,4 @@
 # 3 - Functional-programming
 
 * ## [3.1 - What does it mean?](https://github.com/CountNick/functional-programming/wiki/3.1-What-does-it-mean%3F)
+* ## [3.2 - Functional-programming](https://github.com/CountNick/functional-programming/wiki/3.3-Exploring-D3)
