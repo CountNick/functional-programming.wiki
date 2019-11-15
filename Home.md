@@ -13,3 +13,11 @@
 * ## [3.1 - What does it mean?](https://github.com/CountNick/functional-programming/wiki/3.1-What-does-it-mean%3F)
 * ## [3.2 - Functional-programming](https://github.com/CountNick/functional-programming/wiki/3.3-Exploring-D3)
 * ## [3.3 - Exploring D3](https://github.com/CountNick/functional-programming/wiki/3.3-Exploring-D3)
+
+# Credits
+
+[Mohammed](https://github.com/MohamadAlGhorani)
+[Eyob](https://github.com/EyobDejene)
+[Ramon](https://github.com/Ramon96)
+[Laurens](https://github.com/razpudding)
+
