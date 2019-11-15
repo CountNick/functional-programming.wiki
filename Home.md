@@ -16,8 +16,8 @@
 
 # Credits
 
-[Mohammed](https://github.com/MohamadAlGhorani)
-[Eyob](https://github.com/EyobDejene)
-[Ramon](https://github.com/Ramon96)
-[Laurens](https://github.com/razpudding)
+* ### [Mohammed](https://github.com/MohamadAlGhorani)
+* ### [Eyob](https://github.com/EyobDejene)
+* ### [Ramon](https://github.com/Ramon96)
+* ### [Laurens](https://github.com/razpudding)
 
